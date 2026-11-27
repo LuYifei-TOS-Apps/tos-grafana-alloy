@@ -1,0 +1,26 @@
+{
+  "id": "grafana-alloy",
+  "recipe": "alloy-v1",
+  "version": "1.22.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-grafana-alloy#readme",
+  "official": "https://grafana.com/oss/alloy/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Grafana Alloy",
+      "auth": "Grafana Labs and contributors",
+      "descript": "Collect OpenTelemetry metrics, logs and traces and send them to configured destinations. The initial pipeline writes to a local JSONL file.",
+      "important": "OTLP HTTP and the diagnostic interface bind to the NAS loopback by default. Edit config.alloy in the application data directory to configure another destination.",
+      "release_note": "Initial TOS package for Grafana Alloy 1.22.0."
+    },
+    "zh-cn": {
+      "name": "Grafana Alloy",
+      "auth": "Grafana Labs 与贡献者",
+      "descript": "接收 OpenTelemetry 指标、日志和追踪，按配置转发。初始配置写入本地 JSONL 文件。",
+      "important": "OTLP HTTP 和诊断界面默认仅监听 NAS 回环地址。在应用数据目录编辑 config.alloy 可配置其他目的地。",
+      "release_note": "Grafana Alloy 1.22.0 的首个 TOS 安装包。"
+    }
+  }
+}

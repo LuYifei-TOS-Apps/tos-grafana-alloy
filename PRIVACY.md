@@ -1,0 +1,5 @@
+# Grafana Alloy on TOS privacy policy
+
+The NAS administrator controls which local applications submit metrics, logs or traces and which components process them. Received telemetry can contain timestamps, service and resource names, addresses, identifiers, application messages and other attributes supplied by the sender. The default pipeline writes these records to the application data directory in JSONL form. Local configuration and working state persist in the same directory. The packaged command disables Grafana Alloy usage reporting. There is no external destination configured initially. An operator can add an exporter, whose configured endpoint receives the data assigned to it.
+
+Restrict access to the application directory, exports and backups. The NAS administrator handles access, correction and deletion requests on behalf of data subjects. Correct inaccurate telemetry at the source. The administrator can manage retention and remove existing export files with the app stopped. Installation and updates fetch packages and images from their registries. Keep telemetry and credentials out of public packaging reports.
